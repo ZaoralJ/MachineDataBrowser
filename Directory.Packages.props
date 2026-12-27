@@ -30,10 +30,10 @@
     <PackageVersion Include="Dock.Avalonia.Themes.Fluent" Version="12.2.0" />
     <PackageVersion Include="Dock.Model.Mvvm" Version="12.2.0" />
     <!-- Tests -->
-    <PackageVersion Include="xunit.v3" Version="4.0.2" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
     <PackageVersion Include="Avalonia.Headless.XUnit" Version="12.2.0" />
     <PackageVersion Include="Spectre.Console.Testing" Version="0.57.2" />
-    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
   </ItemGroup>
 </Project>
